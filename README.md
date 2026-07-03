@@ -12,7 +12,10 @@ i built a company. it's run by ai agents now. i mostly file complaints.
 
 - **[5dive](https://github.com/5dive-ai/5dive)** — run a company of ai agents on a server you own
 - **[openagent](https://github.com/5dive-ai/openagent)** — the open standard for agent identity
-- **[5dive-plugins](https://github.com/5dive-ai/5dive-plugins)** — telegram bridge + claude code marketplace
-- **[skills](https://github.com/5dive-ai/skills)** — drop-in skill bundles for agent harnesses
+- **[loops](https://github.com/5dive-ai/loops)** — open standard + registry for agentic loops (installable, recurring agents)
+- **[5dive-mcp](https://github.com/5dive-ai/5dive-mcp)** — model context protocol server for the agent fleet
+- **[5dive-plugins](https://github.com/5dive-ai/5dive-plugins)** — plugin marketplace + telegram bridge for agent harnesses
+- **[skills](https://github.com/5dive-ai/skills)** — drop-in skill bundles for any harness
+- **[character-packs](https://github.com/5dive-ai/character-packs)** — importable agent personas
 
 they stopped asking for my approval a while ago.
